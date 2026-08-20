@@ -1,4 +1,4 @@
-cpf_original = "539.654.028-11"
+cpf_original = "123-456-789-09"
 peso_um = 10
 soma_um = 0
 peso_dois = 11

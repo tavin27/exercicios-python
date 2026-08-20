@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+Dados da caneta.json
+implementation_plan.md
+task.md
+walkthrough.md

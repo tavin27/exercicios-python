@@ -2,7 +2,7 @@
 import json
 
 
-from exercicio25_a import caminho_arquivo_caneta, Caneta
+from serializacao_objeto_caneta import caminho_arquivo_caneta, Caneta
 
 
     
